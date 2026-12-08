@@ -1,0 +1,3 @@
+embed_dim,selected_epoch,train_loss_selected,val_loss_selected,loss_gap_selected,minimum_val_loss,val_fluctuation,val_upward_change
+128,10.4,0.03216688,0.15813294,0.12596606,0.15813294,0.07974163,0.016616661
+512,9.0,-0.0006711985,0.13576564,0.13643685,0.13576564,0.08188371,0.013675474
