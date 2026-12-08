@@ -1,0 +1,37 @@
+python: /projects/e32998/env/bin/python
+running in: /gpfs/home/gyr0436/Hernandez_Javier_quest_github_ex/metadata_table/Presentation2_base_code
+hashing 78,890 PNG files with 8 threads ...
+  10,000 / 78,890 hashed (20s)
+  20,000 / 78,890 hashed (40s)
+  30,000 / 78,890 hashed (61s)
+  40,000 / 78,890 hashed (82s)
+  50,000 / 78,890 hashed (104s)
+  60,000 / 78,890 hashed (125s)
+  70,000 / 78,890 hashed (144s)
+
+ALL CASES: 78,890 patches in 93 cases
+  extra copies (same image twice in one slice): 593 (0.75% of all patches)
+  cases affected: 73 of 93  |  stain-slices affected: 237
+  typical gap between a patch and its copy: median 1 patches (same stretch of tissue patched twice)
+  35 slices have an image repeated more than 3 times (often a blank/background square - worth a look)
+  images shared between different slices or cases: 0
+
+cases with the most extra copies:
+ case_id  n_patches  extra_copies  pct_extra  slices_with_duplicates       worst_slice  worst_slice_copies
+     104       3818            99       2.59                      28       h&e/match_8                  12
+      38       2805            68       2.42                      18    sox10/match_11                   8
+      70       1002            42       4.19                       6     sox10/match_5                  11
+      19       2445            29       1.19                       8       h&e/match_2                  21
+      57       1142            28       2.45                       4       h&e/match_2                  15
+      41       1725            21       1.22                       3       h&e/match_2                  11
+      51        750            20       2.67                       4       h&e/match_2                   8
+      64       1622            15       0.92                       8     melan/match_2                   3
+      28       1052            13       1.24                       6 melan/unmatched_1                   3
+      48        984            12       1.22                       5     melan/match_2                   4
+      97       2378            10       0.42                       4   h&e/unmatched_9                   5
+       3        862            10       1.16                       4     melan/match_1                   4
+      18        960             9       0.94                       3 melan/unmatched_4                   4
+      34        588             9       1.53                       3 melan/unmatched_1                   4
+      84       1181             9       0.76                       4    h&e/unmatched3                   4
+
+wrote metadata/duplicates/all_summary_by_case.csv, all_summary_by_slice.csv, all_delete_list.csv, all_cross_slice.csv, all_patch_hashes.csv
