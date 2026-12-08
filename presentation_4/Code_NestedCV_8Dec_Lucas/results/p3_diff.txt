@@ -1,0 +1,8 @@
+EXPLORATORY comparison with P3 (different outer folds and 895 fewer embeddings in P3; not a controlled test)
+P3 cases: 99  same case set as P4: True
+P3 refit (old folds): 93/99 wrong=[26, 41, 45, 46, 93, 96]
+128 ensemble: 94/99 wrong=[33, 44, 46, 56, 86]  fixed vs P3=5 newly wrong=4  exact McNemar p=1.000
+128 refit: 94/99 wrong=[27, 33, 44, 46, 56]  fixed vs P3=5 newly wrong=4  exact McNemar p=1.000
+512 ensemble: 95/99 wrong=[44, 46, 56, 93]  fixed vs P3=4 newly wrong=2  exact McNemar p=0.688
+512 refit: 91/99 wrong=[18, 19, 20, 44, 46, 50, 56, 75]  fixed vs P3=5 newly wrong=7  exact McNemar p=0.774
+128 vs 512 ensemble (same folds): 1 vs 2, exact McNemar p=1.000

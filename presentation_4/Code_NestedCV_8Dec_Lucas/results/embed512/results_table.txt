@@ -1,0 +1,56 @@
+
+=== Ensemble (primary: own epoch, mean prob) ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.900   0.857   0.923  18/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.960   0.914   0.984  95/99   ranges acc 0.900-1.000, benign 0.857-1.000, HG 0.923-1.000
+
+=== Refit (one model) ===
+fold       acc  benign      HG  correct
+A        0.850   1.000   0.769  17/20
+B        0.900   0.857   0.923  18/20
+C        0.900   1.000   0.846  18/20
+D        0.947   0.857   1.000  18/19
+E        1.000   1.000   1.000  20/20
+pooled   0.919   0.943   0.906  91/99   ranges acc 0.850-1.000, benign 0.857-1.000, HG 0.769-1.000
+
+=== Ensemble, majority vote ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.900   0.857   0.923  18/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.960   0.914   0.984  95/99   ranges acc 0.900-1.000, benign 0.857-1.000, HG 0.923-1.000
+
+=== Ensemble, shared epoch, mean prob ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.900   0.857   0.923  18/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.960   0.914   0.984  95/99   ranges acc 0.900-1.000, benign 0.857-1.000, HG 0.923-1.000
+
+=== Ensemble, shared epoch, vote ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.900   0.857   0.923  18/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.960   0.914   0.984  95/99   ranges acc 0.900-1.000, benign 0.857-1.000, HG 0.923-1.000
+
+=== Selected configuration per outer fold ===
+A: lr=6.83e-04, wd=0.00e+00, cls_do=0.465, proj_do=0.218, ent=0.00e+00; shared epoch 8; own epochs B=16, C=8, D=8, E=2; trial 32; widened=1; on edge=0
+     edge note: weight_decay=0 is an allowed search point, not an edge
+     edge note: entropy_lambda=0 is an allowed search point, not an edge
+B: lr=5.90e-04, wd=3.27e-04, cls_do=0.324, proj_do=0.288, ent=0.00e+00; shared epoch 9; own epochs A=12, C=9, D=11, E=14; trial 37; widened=0; on edge=0
+     edge note: entropy_lambda=0 is an allowed search point, not an edge
+C: lr=2.70e-04, wd=2.04e-01, cls_do=0.036, proj_do=0.388, ent=5.20e-02; shared epoch 11; own epochs A=14, B=12, D=7, E=5; trial 3; widened=0; on edge=0
+D: lr=1.28e-04, wd=1.08e-02, cls_do=0.158, proj_do=0.456, ent=4.60e-03; shared epoch 14; own epochs A=19, B=14, C=10, E=6; trial 36; widened=0; on edge=0
+E: lr=4.44e-04, wd=0.00e+00, cls_do=0.419, proj_do=0.198, ent=4.14e-01; shared epoch 7; own epochs A=10, B=7, C=9, D=4; trial 9; widened=1; on edge=0
+     edge note: weight_decay=0 is an allowed search point, not an edge

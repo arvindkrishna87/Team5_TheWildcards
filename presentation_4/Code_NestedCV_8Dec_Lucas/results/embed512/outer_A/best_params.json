@@ -1,0 +1,250 @@
+{
+  "outer_test_fold": "A",
+  "hparams": {
+    "learning_rate": 0.0006831673979731006,
+    "weight_decay": 0.0,
+    "classifier_dropout": 0.46540664417068867,
+    "entropy_lambda": 0.0,
+    "projector_dropout": 0.21808718805433522
+  },
+  "selected_epochs": 8,
+  "mean_val_at_selected": 0.2004813606968894,
+  "val_at_selected": {
+    "B": 0.06342247570125267,
+    "C": 0.02331286041411019,
+    "D": 0.1285842200979806,
+    "E": 0.5866058865742142
+  },
+  "refit_class_weights": {
+    "benign": 1.4107142857142858,
+    "high_grade": 0.7745098039215687,
+    "n_benign": 28,
+    "n_high": 51
+  },
+  "widened": 1,
+  "bounds_used": {
+    "learning_rate": [
+      1e-05,
+      0.01
+    ],
+    "weight_decay": [
+      1.0000000000000002e-06,
+      1000.0
+    ],
+    "entropy_lambda": [
+      0.001,
+      1.0
+    ],
+    "classifier_dropout": [
+      0.0,
+      0.5
+    ],
+    "projector_dropout": [
+      0.0,
+      0.5
+    ]
+  },
+  "boundary_notes": [
+    "learning_rate=0.000828949 is within the upper 5% of [1e-05, 0.001]; upper bound becomes 0.01",
+    "weight_decay=1.05873e-05 is within the lower 5% of [1e-05, 1000]; lower bound becomes 1e-06"
+  ],
+  "still_on_expandable_edge": 0,
+  "final_edge_notes": [
+    "weight_decay=0 is an allowed search point, not an edge",
+    "entropy_lambda=0 is an allowed search point, not an edge"
+  ],
+  "reported_epoch": 8,
+  "refit_train_loss_per_epoch": [
+    0.617869783219398,
+    0.43522418437148386,
+    0.2848495773424371,
+    0.08554125850459278,
+    0.08824041996187958,
+    0.06709457869692702,
+    0.04091735375612151,
+    0.12656038344752935
+  ],
+  "refit_test_loss_per_epoch": [
+    0.3425084754497141,
+    0.3419268428767612,
+    0.3484545099449211,
+    0.052506573776174646,
+    0.38124766694042816,
+    0.036284350832979574,
+    0.03971516642693861,
+    0.4718386837914675
+  ],
+  "refit_lr_schedule": [
+    0.0006831673979731006,
+    0.0006831673979731006,
+    0.0006831673979731006,
+    0.0006831673979731006,
+    0.0006831673979731006,
+    0.0006831673979731006,
+    0.0006831673979731006,
+    0.0006831673979731006
+  ],
+  "inner_lr_histories": [
+    [
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0001461295064264462,
+      0.0001461295064264462,
+      0.0001461295064264462
+    ],
+    [
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0001461295064264462,
+      0.0001461295064264462,
+      0.0001461295064264462
+    ],
+    [
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0001461295064264462,
+      0.0001461295064264462,
+      0.0001461295064264462
+    ],
+    [
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0006831673979731006,
+      0.0001461295064264462,
+      0.0001461295064264462,
+      0.0001461295064264462
+    ]
+  ],
+  "test_group_loaded_after_refit": 1,
+  "metrics": {
+    "accuracy": 0.85,
+    "benign_recall": 1.0,
+    "high_grade_recall": 0.7692307692307693
+  },
+  "embed_dim": 512,
+  "ensemble": {
+    "trial_number": 32,
+    "members": [
+      {
+        "val_group": "B",
+        "train_groups": [
+          "C",
+          "D",
+          "E"
+        ],
+        "own_epoch": 16,
+        "own_val_loss": 0.01217884429658355,
+        "shared_epoch": 8
+      },
+      {
+        "val_group": "C",
+        "train_groups": [
+          "B",
+          "D",
+          "E"
+        ],
+        "own_epoch": 8,
+        "own_val_loss": 0.02331286041411019,
+        "shared_epoch": 8
+      },
+      {
+        "val_group": "D",
+        "train_groups": [
+          "B",
+          "C",
+          "E"
+        ],
+        "own_epoch": 8,
+        "own_val_loss": 0.1285842200979806,
+        "shared_epoch": 8
+      },
+      {
+        "val_group": "E",
+        "train_groups": [
+          "B",
+          "C",
+          "D"
+        ],
+        "own_epoch": 2,
+        "own_val_loss": 0.39296707106692774,
+        "shared_epoch": 8
+      }
+    ],
+    "metrics": {
+      "refit": {
+        "accuracy": 0.85,
+        "benign_recall": 1.0,
+        "high_grade_recall": 0.7692307692307693
+      },
+      "own_mean": {
+        "accuracy": 1.0,
+        "benign_recall": 1.0,
+        "high_grade_recall": 1.0
+      },
+      "own_vote": {
+        "accuracy": 1.0,
+        "benign_recall": 1.0,
+        "high_grade_recall": 1.0
+      },
+      "shared_mean": {
+        "accuracy": 1.0,
+        "benign_recall": 1.0,
+        "high_grade_recall": 1.0
+      },
+      "shared_vote": {
+        "accuracy": 1.0,
+        "benign_recall": 1.0,
+        "high_grade_recall": 1.0
+      }
+    },
+    "primary_rule": "own_mean"
+  },
+  "ensemble_predictions": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_A/ensemble_predictions.csv",
+  "ensemble_members_file": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_A/study_widened/members/trial_0032.pt",
+  "checkpoint": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_A/refit.pth",
+  "predictions": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_A/predictions.csv",
+  "refit_curves": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_A/refit_curves.npz"
+}

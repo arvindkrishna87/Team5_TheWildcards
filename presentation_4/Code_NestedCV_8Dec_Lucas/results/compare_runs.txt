@@ -1,0 +1,6 @@
+Case-by-case, primary ensemble: A=../runs/embed128_40trials  B=../runs/embed512_40trials
+case  33 (true HG): A p=0.021 wrong | B p=0.526 right
+case  86 (true benign): A p=0.584 wrong | B p=0.469 right
+case  93 (true benign): A p=0.398 right | B p=0.546 wrong
+wrong in both: [44, 46, 56]
+discordant: A right/B wrong=1, A wrong/B right=2

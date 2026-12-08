@@ -1,0 +1,59 @@
+
+=== Ensemble (primary: own epoch, mean prob) ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.850   0.857   0.846  17/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.949   0.914   0.969  94/99   ranges acc 0.850-1.000, benign 0.857-1.000, HG 0.846-1.000
+
+=== Refit (one model) ===
+fold       acc  benign      HG  correct
+A        0.950   0.857   1.000  19/20
+B        0.850   0.857   0.846  17/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        1.000   1.000   1.000  20/20
+pooled   0.949   0.914   0.969  94/99   ranges acc 0.850-1.000, benign 0.857-1.000, HG 0.846-1.000
+
+=== Ensemble, majority vote ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.850   0.857   0.846  17/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.949   0.914   0.969  94/99   ranges acc 0.850-1.000, benign 0.857-1.000, HG 0.846-1.000
+
+=== Ensemble, shared epoch, mean prob ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.900   1.000   0.846  18/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.960   0.943   0.969  95/99   ranges acc 0.900-1.000, benign 0.857-1.000, HG 0.846-1.000
+
+=== Ensemble, shared epoch, vote ===
+fold       acc  benign      HG  correct
+A        1.000   1.000   1.000  20/20
+B        0.900   1.000   0.846  18/20
+C        1.000   1.000   1.000  20/20
+D        0.947   0.857   1.000  18/19
+E        0.950   0.857   1.000  19/20
+pooled   0.960   0.943   0.969  95/99   ranges acc 0.900-1.000, benign 0.857-1.000, HG 0.846-1.000
+
+=== Selected configuration per outer fold ===
+A: lr=6.32e-04, wd=9.08e-03, cls_do=0.362, proj_do=0.181, ent=0.00e+00; shared epoch 11; own epochs B=11, C=15, D=5, E=7; trial 26; widened=0; on edge=0
+     edge note: entropy_lambda=0 is an allowed search point, not an edge
+B: lr=1.75e-04, wd=1.61e-02, cls_do=0.003, proj_do=0.470, ent=0.00e+00; shared epoch 13; own epochs A=9, C=20, D=21, E=7; trial 29; widened=0; on edge=0
+     edge note: entropy_lambda=0 is an allowed search point, not an edge
+     edge note: classifier_dropout=0.00298916 is near the legal lower bound 0; the range is not widened
+C: lr=5.09e-04, wd=0.00e+00, cls_do=0.288, proj_do=0.323, ent=0.00e+00; shared epoch 12; own epochs A=20, B=13, D=19, E=12; trial 5; widened=1; on edge=0
+     edge note: weight_decay=0 is an allowed search point, not an edge
+     edge note: entropy_lambda=0 is an allowed search point, not an edge
+D: lr=7.02e-04, wd=0.00e+00, cls_do=0.230, proj_do=0.427, ent=9.74e-02; shared epoch 21; own epochs A=15, B=21, C=21, E=24; trial 33; widened=0; on edge=0
+     edge note: weight_decay=0 is an allowed search point, not an edge
+E: lr=4.73e-04, wd=1.88e+00, cls_do=0.455, proj_do=0.232, ent=1.17e-03; shared epoch 21; own epochs A=17, B=22, C=21, D=17; trial 38; widened=1; on edge=1
+     edge note: entropy_lambda=0.00117116 is within the lower 5% of [0.001, 1]; lower bound becomes 0.0001

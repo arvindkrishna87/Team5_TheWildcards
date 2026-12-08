@@ -1,0 +1,520 @@
+
+######## embed128_40trials
+--- outer A
+  ok   40 trials complete in chosen study (40/40)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 128
+  ok   exactly one member file and it is the best trial 26 (['trial_0026.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 11 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=B: trained on CDE, test group A not used
+  ok   member val=B: own epoch 11 = argmin of its val curve (of 19 epochs)
+  ok   member val=B: shared epoch 11
+  ok   member val=B: projector is 1536->128
+  ok   member val=B: own==shared epoch so weights identical
+  ok   member val=C: trained on BDE, test group A not used
+  ok   member val=C: own epoch 15 = argmin of its val curve (of 19 epochs)
+  ok   member val=C: shared epoch 11
+  ok   member val=C: projector is 1536->128
+  ok   member val=C: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=D: trained on BCE, test group A not used
+  ok   member val=D: own epoch 5 = argmin of its val curve (of 19 epochs)
+  ok   member val=D: shared epoch 11
+  ok   member val=D: projector is 1536->128
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=E: trained on BCD, test group A not used
+  ok   member val=E: own epoch 7 = argmin of its val curve (of 19 epochs)
+  ok   member val=E: shared epoch 11
+  ok   member val=E: projector is 1536->128
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group A exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member B: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (0.950)
+  ok   metrics own_mean recomputed = saved (1.000)
+  ok   metrics own_vote recomputed = saved (1.000)
+  ok   metrics shared_mean recomputed = saved (1.000)
+  ok   metrics shared_vote recomputed = saved (1.000)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer B
+  ok   40 trials complete in chosen study (40/40)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 128
+  ok   exactly one member file and it is the best trial 29 (['trial_0029.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 13 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on CDE, test group B not used
+  ok   member val=A: own epoch 9 = argmin of its val curve (of 21 epochs)
+  ok   member val=A: shared epoch 13
+  ok   member val=A: projector is 1536->128
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=C: trained on ADE, test group B not used
+  ok   member val=C: own epoch 20 = argmin of its val curve (of 21 epochs)
+  ok   member val=C: shared epoch 13
+  ok   member val=C: projector is 1536->128
+  ok   member val=C: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=D: trained on ACE, test group B not used
+  ok   member val=D: own epoch 21 = argmin of its val curve (of 21 epochs)
+  ok   member val=D: shared epoch 13
+  ok   member val=D: projector is 1536->128
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=E: trained on ACD, test group B not used
+  ok   member val=E: own epoch 7 = argmin of its val curve (of 21 epochs)
+  ok   member val=E: shared epoch 13
+  ok   member val=E: projector is 1536->128
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group B exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   metrics refit recomputed = saved (0.850)
+  ok   metrics own_mean recomputed = saved (0.850)
+  ok   metrics own_vote recomputed = saved (0.850)
+  ok   metrics shared_mean recomputed = saved (0.900)
+  ok   metrics shared_vote recomputed = saved (0.900)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer C
+  ok   40 trials complete in chosen study (40/40)
+  ok   original study also has 40 complete trials
+       (original best 0.0833, widened best 0.1288; base code uses widened)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 128
+  ok   exactly one member file and it is the best trial 5 (['trial_0005.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 12 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on BDE, test group C not used
+  ok   member val=A: own epoch 20 = argmin of its val curve (of 20 epochs)
+  ok   member val=A: shared epoch 12
+  ok   member val=A: projector is 1536->128
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=B: trained on ADE, test group C not used
+  ok   member val=B: own epoch 13 = argmin of its val curve (of 20 epochs)
+  ok   member val=B: shared epoch 12
+  ok   member val=B: projector is 1536->128
+  ok   member val=B: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=D: trained on ABE, test group C not used
+  ok   member val=D: own epoch 19 = argmin of its val curve (of 20 epochs)
+  ok   member val=D: shared epoch 12
+  ok   member val=D: projector is 1536->128
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=E: trained on ABD, test group C not used
+  ok   member val=E: own epoch 12 = argmin of its val curve (of 20 epochs)
+  ok   member val=E: shared epoch 12
+  ok   member val=E: projector is 1536->128
+  ok   member val=E: own==shared epoch so weights identical
+  ok   test cases = group C exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member E: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (1.000)
+  ok   metrics own_mean recomputed = saved (1.000)
+  ok   metrics own_vote recomputed = saved (1.000)
+  ok   metrics shared_mean recomputed = saved (1.000)
+  ok   metrics shared_vote recomputed = saved (1.000)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer D
+  ok   40 trials complete in chosen study (40/40)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 128
+  ok   exactly one member file and it is the best trial 33 (['trial_0033.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 21 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on BCE, test group D not used
+  ok   member val=A: own epoch 15 = argmin of its val curve (of 29 epochs)
+  ok   member val=A: shared epoch 21
+  ok   member val=A: projector is 1536->128
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=B: trained on ACE, test group D not used
+  ok   member val=B: own epoch 21 = argmin of its val curve (of 29 epochs)
+  ok   member val=B: shared epoch 21
+  ok   member val=B: projector is 1536->128
+  ok   member val=B: own==shared epoch so weights identical
+  ok   member val=C: trained on ABE, test group D not used
+  ok   member val=C: own epoch 21 = argmin of its val curve (of 29 epochs)
+  ok   member val=C: shared epoch 21
+  ok   member val=C: projector is 1536->128
+  ok   member val=C: own==shared epoch so weights identical
+  ok   member val=E: trained on ABC, test group D not used
+  ok   member val=E: own epoch 24 = argmin of its val curve (of 29 epochs)
+  ok   member val=E: shared epoch 21
+  ok   member val=E: projector is 1536->128
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group D exactly (19)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member B: same epoch -> same test probs
+  ok   member C: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (0.947)
+  ok   metrics own_mean recomputed = saved (0.947)
+  ok   metrics own_vote recomputed = saved (0.947)
+  ok   metrics shared_mean recomputed = saved (0.947)
+  ok   metrics shared_vote recomputed = saved (0.947)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer E
+  ok   40 trials complete in chosen study (40/40)
+  ok   original study also has 40 complete trials
+       (original best 0.1369, widened best 0.1483; base code uses widened)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 128
+  ok   exactly one member file and it is the best trial 38 (['trial_0038.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 21 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on BCD, test group E not used
+  ok   member val=A: own epoch 17 = argmin of its val curve (of 29 epochs)
+  ok   member val=A: shared epoch 21
+  ok   member val=A: projector is 1536->128
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=B: trained on ACD, test group E not used
+  ok   member val=B: own epoch 22 = argmin of its val curve (of 29 epochs)
+  ok   member val=B: shared epoch 21
+  ok   member val=B: projector is 1536->128
+  ok   member val=B: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=C: trained on ABD, test group E not used
+  ok   member val=C: own epoch 21 = argmin of its val curve (of 29 epochs)
+  ok   member val=C: shared epoch 21
+  ok   member val=C: projector is 1536->128
+  ok   member val=C: own==shared epoch so weights identical
+  ok   member val=D: trained on ABC, test group E not used
+  ok   member val=D: own epoch 17 = argmin of its val curve (of 29 epochs)
+  ok   member val=D: shared epoch 21
+  ok   member val=D: projector is 1536->128
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group E exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member C: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (1.000)
+  ok   metrics own_mean recomputed = saved (0.950)
+  ok   metrics own_vote recomputed = saved (0.950)
+  ok   metrics shared_mean recomputed = saved (0.950)
+  ok   metrics shared_vote recomputed = saved (0.950)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+  ok   pooled: 99 cases, each once
+  ok   results/pooled_predictions.csv = concatenated fold files
+       results_table.csv columns: ['outer_fold', 'rule', 'accuracy', 'benign_recall', 'high_grade_recall', 'n', 'n_correct', 'learning_rate']
+       pooled own_mean: acc 0.9495 benign 0.9143 HG 0.9688 (94/99)
+       pooled refit: acc 0.9495 benign 0.9143 HG 0.9688 (94/99)
+       p_refit: mean|p-0.5| 0.4719  Brier 0.0507
+       p_own_mean: mean|p-0.5| 0.4343  Brier 0.0425
+
+######## embed512_40trials
+--- outer A
+  ok   40 trials complete in chosen study (40/40)
+  ok   original study also has 40 complete trials
+       (original best 0.1665, widened best 0.2005; base code uses widened)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 512
+  ok   exactly one member file and it is the best trial 32 (['trial_0032.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 8 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=B: trained on CDE, test group A not used
+  ok   member val=B: own epoch 16 = argmin of its val curve (of 16 epochs)
+  ok   member val=B: shared epoch 8
+  ok   member val=B: projector is 1536->512
+  ok   member val=B: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=C: trained on BDE, test group A not used
+  ok   member val=C: own epoch 8 = argmin of its val curve (of 16 epochs)
+  ok   member val=C: shared epoch 8
+  ok   member val=C: projector is 1536->512
+  ok   member val=C: own==shared epoch so weights identical
+  ok   member val=D: trained on BCE, test group A not used
+  ok   member val=D: own epoch 8 = argmin of its val curve (of 16 epochs)
+  ok   member val=D: shared epoch 8
+  ok   member val=D: projector is 1536->512
+  ok   member val=D: own==shared epoch so weights identical
+  ok   member val=E: trained on BCD, test group A not used
+  ok   member val=E: own epoch 2 = argmin of its val curve (of 16 epochs)
+  ok   member val=E: shared epoch 8
+  ok   member val=E: projector is 1536->512
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group A exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member C: same epoch -> same test probs
+  ok   member D: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (0.850)
+  ok   metrics own_mean recomputed = saved (1.000)
+  ok   metrics own_vote recomputed = saved (1.000)
+  ok   metrics shared_mean recomputed = saved (1.000)
+  ok   metrics shared_vote recomputed = saved (1.000)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer B
+  ok   40 trials complete in chosen study (40/40)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 512
+  ok   exactly one member file and it is the best trial 37 (['trial_0037.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 9 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on CDE, test group B not used
+  ok   member val=A: own epoch 12 = argmin of its val curve (of 17 epochs)
+  ok   member val=A: shared epoch 9
+  ok   member val=A: projector is 1536->512
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=C: trained on ADE, test group B not used
+  ok   member val=C: own epoch 9 = argmin of its val curve (of 17 epochs)
+  ok   member val=C: shared epoch 9
+  ok   member val=C: projector is 1536->512
+  ok   member val=C: own==shared epoch so weights identical
+  ok   member val=D: trained on ACE, test group B not used
+  ok   member val=D: own epoch 11 = argmin of its val curve (of 17 epochs)
+  ok   member val=D: shared epoch 9
+  ok   member val=D: projector is 1536->512
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=E: trained on ACD, test group B not used
+  ok   member val=E: own epoch 14 = argmin of its val curve (of 17 epochs)
+  ok   member val=E: shared epoch 9
+  ok   member val=E: projector is 1536->512
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group B exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member C: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (0.900)
+  ok   metrics own_mean recomputed = saved (0.900)
+  ok   metrics own_vote recomputed = saved (0.900)
+  ok   metrics shared_mean recomputed = saved (0.900)
+  ok   metrics shared_vote recomputed = saved (0.900)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer C
+  ok   40 trials complete in chosen study (40/40)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 512
+  ok   exactly one member file and it is the best trial 3 (['trial_0003.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 11 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on BDE, test group C not used
+  ok   member val=A: own epoch 14 = argmin of its val curve (of 19 epochs)
+  ok   member val=A: shared epoch 11
+  ok   member val=A: projector is 1536->512
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=B: trained on ADE, test group C not used
+  ok   member val=B: own epoch 12 = argmin of its val curve (of 19 epochs)
+  ok   member val=B: shared epoch 11
+  ok   member val=B: projector is 1536->512
+  ok   member val=B: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=D: trained on ABE, test group C not used
+  ok   member val=D: own epoch 7 = argmin of its val curve (of 19 epochs)
+  ok   member val=D: shared epoch 11
+  ok   member val=D: projector is 1536->512
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=E: trained on ABD, test group C not used
+  ok   member val=E: own epoch 5 = argmin of its val curve (of 19 epochs)
+  ok   member val=E: shared epoch 11
+  ok   member val=E: projector is 1536->512
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group C exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   metrics refit recomputed = saved (0.900)
+  ok   metrics own_mean recomputed = saved (1.000)
+  ok   metrics own_vote recomputed = saved (1.000)
+  ok   metrics shared_mean recomputed = saved (1.000)
+  ok   metrics shared_vote recomputed = saved (1.000)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer D
+  ok   40 trials complete in chosen study (40/40)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 512
+  ok   exactly one member file and it is the best trial 36 (['trial_0036.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 14 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on BCE, test group D not used
+  ok   member val=A: own epoch 19 = argmin of its val curve (of 22 epochs)
+  ok   member val=A: shared epoch 14
+  ok   member val=A: projector is 1536->512
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=B: trained on ACE, test group D not used
+  ok   member val=B: own epoch 14 = argmin of its val curve (of 22 epochs)
+  ok   member val=B: shared epoch 14
+  ok   member val=B: projector is 1536->512
+  ok   member val=B: own==shared epoch so weights identical
+  ok   member val=C: trained on ABE, test group D not used
+  ok   member val=C: own epoch 10 = argmin of its val curve (of 22 epochs)
+  ok   member val=C: shared epoch 14
+  ok   member val=C: projector is 1536->512
+  ok   member val=C: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=E: trained on ABC, test group D not used
+  ok   member val=E: own epoch 6 = argmin of its val curve (of 22 epochs)
+  ok   member val=E: shared epoch 14
+  ok   member val=E: projector is 1536->512
+  ok   member val=E: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group D exactly (19)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member B: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (0.947)
+  ok   metrics own_mean recomputed = saved (0.947)
+  ok   metrics own_vote recomputed = saved (0.947)
+  ok   metrics shared_mean recomputed = saved (0.947)
+  ok   metrics shared_vote recomputed = saved (0.947)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+--- outer E
+  ok   40 trials complete in chosen study (40/40)
+  ok   original study also has 40 complete trials
+       (original best 0.1885, widened best 0.1623; base code uses widened)
+  ok   best_params epoch = Optuna best trial epoch
+  ok   best_params score = Optuna best value
+  ok   embed_dim recorded = 512
+  ok   exactly one member file and it is the best trial 9 (['trial_0009.pt'])
+  ok   member file / ensemble trial number match
+  ok   member file score = best value
+  ok   member file embed_dim
+  ok   member hparams = selected hparams
+  ok   shared epoch 7 = argmin of mean val curve
+  ok   4 members, one per non-test group
+  ok   member val=A: trained on BCD, test group E not used
+  ok   member val=A: own epoch 10 = argmin of its val curve (of 15 epochs)
+  ok   member val=A: shared epoch 7
+  ok   member val=A: projector is 1536->512
+  ok   member val=A: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=B: trained on ACD, test group E not used
+  ok   member val=B: own epoch 7 = argmin of its val curve (of 15 epochs)
+  ok   member val=B: shared epoch 7
+  ok   member val=B: projector is 1536->512
+  ok   member val=B: own==shared epoch so weights identical
+  ok   member val=C: trained on ABD, test group E not used
+  ok   member val=C: own epoch 9 = argmin of its val curve (of 15 epochs)
+  ok   member val=C: shared epoch 7
+  ok   member val=C: projector is 1536->512
+  ok   member val=C: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   member val=D: trained on ABC, test group E not used
+  ok   member val=D: own epoch 4 = argmin of its val curve (of 15 epochs)
+  ok   member val=D: shared epoch 7
+  ok   member val=D: projector is 1536->512
+  ok   member val=D: own!=shared epoch so weights differ (snapshot is a real copy)
+  ok   test cases = group E exactly (20)
+  ok   true labels match CSV (class 1 benign, 3/4 HG)
+  ok   refit columns = predictions.csv
+  ok   own: p_mean = mean of 4 member probs
+  ok   own: pred = mean > 0.5
+  ok   own: vote rule (ties by mean)
+  ok   shared: p_mean = mean of 4 member probs
+  ok   shared: pred = mean > 0.5
+  ok   shared: vote rule (ties by mean)
+  ok   member B: same epoch -> same test probs
+  ok   metrics refit recomputed = saved (1.000)
+  ok   metrics own_mean recomputed = saved (0.950)
+  ok   metrics own_vote recomputed = saved (0.950)
+  ok   metrics shared_mean recomputed = saved (0.950)
+  ok   metrics shared_vote recomputed = saved (0.950)
+  ok   refit metrics in best_params agree
+  ok   test group loaded only after refit
+  ok   pooled: 99 cases, each once
+  ok   results/pooled_predictions.csv = concatenated fold files
+       results_table.csv columns: ['outer_fold', 'rule', 'accuracy', 'benign_recall', 'high_grade_recall', 'n', 'n_correct', 'learning_rate']
+       pooled own_mean: acc 0.9596 benign 0.9143 HG 0.9844 (95/99)
+       pooled refit: acc 0.9192 benign 0.9429 HG 0.9062 (91/99)
+       p_refit: mean|p-0.5| 0.4625  Brier 0.0758
+       p_own_mean: mean|p-0.5| 0.4248  Brier 0.0403
+
+128 vs 512 ensemble discordant 1 vs 2, exact McNemar p = 1.000
+
+RESULT: ALL CHECKS PASSED

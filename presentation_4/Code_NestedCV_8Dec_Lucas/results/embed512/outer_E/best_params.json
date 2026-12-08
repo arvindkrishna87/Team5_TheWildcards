@@ -1,0 +1,242 @@
+{
+  "outer_test_fold": "E",
+  "hparams": {
+    "learning_rate": 0.0004440012233460149,
+    "weight_decay": 0.0,
+    "classifier_dropout": 0.4191187024116516,
+    "entropy_lambda": 0.41414571068745887,
+    "projector_dropout": 0.19754527509212494
+  },
+  "selected_epochs": 7,
+  "mean_val_at_selected": 0.16231934139775495,
+  "val_at_selected": {
+    "A": 0.10555746760935737,
+    "B": 0.12438175969985493,
+    "C": 0.04196204176200759,
+    "D": 0.3773760965197999
+  },
+  "refit_class_weights": {
+    "benign": 1.4107142857142858,
+    "high_grade": 0.7745098039215687,
+    "n_benign": 28,
+    "n_high": 51
+  },
+  "widened": 1,
+  "bounds_used": {
+    "learning_rate": [
+      1e-05,
+      0.001
+    ],
+    "weight_decay": [
+      1e-05,
+      1000.0
+    ],
+    "entropy_lambda": [
+      0.0001,
+      1.0
+    ],
+    "classifier_dropout": [
+      0.0,
+      0.5
+    ],
+    "projector_dropout": [
+      0.0,
+      0.5
+    ]
+  },
+  "boundary_notes": [
+    "weight_decay=0 is an allowed search point, not an edge",
+    "entropy_lambda=0.00140619 is within the lower 5% of [0.001, 1]; lower bound becomes 0.0001"
+  ],
+  "still_on_expandable_edge": 0,
+  "final_edge_notes": [
+    "weight_decay=0 is an allowed search point, not an edge"
+  ],
+  "reported_epoch": 7,
+  "refit_train_loss_per_epoch": [
+    0.19607627486126333,
+    -0.04502354769767085,
+    -0.10313954025129729,
+    -0.2755410248720193,
+    -0.2962971112773388,
+    -0.37779174575322794,
+    -0.3417951649502863
+  ],
+  "refit_test_loss_per_epoch": [
+    0.473294839610929,
+    0.2447611867235257,
+    0.11089123556886768,
+    0.12587802216076743,
+    0.6057913101667709,
+    0.2420227280812329,
+    0.08318320337441416
+  ],
+  "refit_lr_schedule": [
+    0.0004440012233460149,
+    0.0004440012233460149,
+    0.0004440012233460149,
+    0.0004440012233460149,
+    0.0004440012233460149,
+    0.0004440012233460149,
+    0.0004440012233460149
+  ],
+  "inner_lr_histories": [
+    [
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      9.497186167371259e-05,
+      9.497186167371259e-05,
+      9.497186167371259e-05
+    ],
+    [
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      9.497186167371259e-05,
+      9.497186167371259e-05,
+      9.497186167371259e-05
+    ],
+    [
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      9.497186167371259e-05,
+      9.497186167371259e-05,
+      9.497186167371259e-05
+    ],
+    [
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      0.0004440012233460149,
+      9.497186167371259e-05,
+      9.497186167371259e-05,
+      9.497186167371259e-05
+    ]
+  ],
+  "test_group_loaded_after_refit": 1,
+  "metrics": {
+    "accuracy": 1.0,
+    "benign_recall": 1.0,
+    "high_grade_recall": 1.0
+  },
+  "embed_dim": 512,
+  "ensemble": {
+    "trial_number": 9,
+    "members": [
+      {
+        "val_group": "A",
+        "train_groups": [
+          "B",
+          "C",
+          "D"
+        ],
+        "own_epoch": 10,
+        "own_val_loss": 0.020908268480475323,
+        "shared_epoch": 7
+      },
+      {
+        "val_group": "B",
+        "train_groups": [
+          "A",
+          "C",
+          "D"
+        ],
+        "own_epoch": 7,
+        "own_val_loss": 0.12438175969985493,
+        "shared_epoch": 7
+      },
+      {
+        "val_group": "C",
+        "train_groups": [
+          "A",
+          "B",
+          "D"
+        ],
+        "own_epoch": 9,
+        "own_val_loss": 0.020565094377041654,
+        "shared_epoch": 7
+      },
+      {
+        "val_group": "D",
+        "train_groups": [
+          "A",
+          "B",
+          "C"
+        ],
+        "own_epoch": 4,
+        "own_val_loss": 0.29579349665956606,
+        "shared_epoch": 7
+      }
+    ],
+    "metrics": {
+      "refit": {
+        "accuracy": 1.0,
+        "benign_recall": 1.0,
+        "high_grade_recall": 1.0
+      },
+      "own_mean": {
+        "accuracy": 0.95,
+        "benign_recall": 0.8571428571428571,
+        "high_grade_recall": 1.0
+      },
+      "own_vote": {
+        "accuracy": 0.95,
+        "benign_recall": 0.8571428571428571,
+        "high_grade_recall": 1.0
+      },
+      "shared_mean": {
+        "accuracy": 0.95,
+        "benign_recall": 0.8571428571428571,
+        "high_grade_recall": 1.0
+      },
+      "shared_vote": {
+        "accuracy": 0.95,
+        "benign_recall": 0.8571428571428571,
+        "high_grade_recall": 1.0
+      }
+    },
+    "primary_rule": "own_mean"
+  },
+  "ensemble_predictions": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_E/ensemble_predictions.csv",
+  "ensemble_members_file": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_E/study_widened/members/trial_0009.pt",
+  "checkpoint": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_E/refit.pth",
+  "predictions": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_E/predictions.csv",
+  "refit_curves": "/home/ele0436/STAT390_coder/presentation4/runs/embed512_40trials/outer_E/refit_curves.npz"
+}

@@ -1,0 +1,10 @@
+
+--- refit vs ensemble: 6 case(s) changed class ---
+case  18 (fold A, true HG): refit p=0.004 -> ensemble p=0.817: wrong -> RIGHT
+case  19 (fold A, true HG): refit p=0.143 -> ensemble p=0.923: wrong -> RIGHT
+case  75 (fold A, true HG): refit p=0.021 -> ensemble p=0.785: wrong -> RIGHT
+case  20 (fold C, true HG): refit p=0.099 -> ensemble p=0.608: wrong -> RIGHT
+case  50 (fold C, true HG): refit p=0.292 -> ensemble p=0.779: wrong -> RIGHT
+case  93 (fold E, true benign): refit p=0.024 -> ensemble p=0.546: right -> WRONG
+refit: mean |p-0.5| = 0.462, Brier = 0.0758
+own_mean: mean |p-0.5| = 0.425, Brier = 0.0403
